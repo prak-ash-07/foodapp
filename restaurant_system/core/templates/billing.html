@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Billing</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand mb-0 h1">💰 Billing</span>
+        <a href="{% url 'dashboard' %}" class="btn btn-light">Back to Dashboard</a>
+    </div>
+</nav>
+
+<div class="container mt-4">
+    <h3>Generate & Pay Bills</h3>
+
+    <!-- Table Selection -->
+    <div class="mb-3">
+        <label for="tableSelect" class="form-label">Select Table</label>
+        <select class="form-select" id="tableSelect"></select>
+    </div>
+
+    <button id="generateBill" class="btn btn-primary mb-3">Generate Bill</button>
+
+    <!-- Bill Details -->
+    <div id="billContainer"></div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script src="{% static 'js/billing.js' %}"></script>
+
+</body>
+</html>
